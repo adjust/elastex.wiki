@@ -1,0 +1,9 @@
+Of course as with Perl in general, [TIMTOWDI](https://en.wikipedia.org/wiki/There's_more_than_one_way_to_do_it), but these are the recommended steps:
+
+ 1. install [homebrew](http://brew.sh/): `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+ 1. install cpanm with homebrew: `brew install cpanm`
+ 1. install Dist::Zilla with cpanm: `cpanm Dist::Zilla`
+ 1. clone elastex git repo: `git clone git@github.com:adjust/elastex.git`
+ 1. change into the cloned directory: `cd elastex`
+ 1. install dependencies: `dzil authordeps --missing | cpanm`
+ 1. install elastex: `dzil install`
