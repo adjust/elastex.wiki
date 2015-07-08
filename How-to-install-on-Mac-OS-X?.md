@@ -2,6 +2,11 @@ Of course as with Perl in general, [TIMTOWDI](https://en.wikipedia.org/wiki/Ther
 
  1. install [homebrew](http://brew.sh/): `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
  1. install cpanm with homebrew: `brew install cpanm`
+ 1. run `cpanm --local-lib=~/perl5 local::lib && eval $(perl -I ~/perl5/lib/perl5/ -Mlocal::lib)`
+ 1. add `eval $(perl -I ~/perl5/lib/perl5/ -Mlocal::lib)` to your shell's automatically sourced file:
+  - detect your shell with: `echo $SHELL`, then:
+    - if BASH: `echo "eval $(perl -I ~/perl5/lib/perl5/ -Mlocal::lib)" >> ~/.bash_profile`
+    - if ZSH: `echo "eval $(perl -I ~/perl5/lib/perl5/ -Mlocal::lib)" >> ~/.zshrc`
  1. install Dist::Zilla with cpanm: `cpanm Dist::Zilla`
  1. clone elastex git repo: `git clone https://github.com/adjust/elastex.git`
  1. change into the cloned directory: `cd elastex`
