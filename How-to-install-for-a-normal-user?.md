@@ -10,7 +10,7 @@ From this point, these are the general installation steps:
  1. run `cpanm --local-lib=~/perl5 local::lib && eval $(perl -I ~/perl5/lib/perl5/ -Mlocal::lib)`
  1. add `eval $(perl -I ~/perl5/lib/perl5/ -Mlocal::lib)` to your shell's automatically sourced file:
   - detect your shell with: `echo $SHELL`, then:
-    - if BASH: `echo "$(perl -I ~/perl5/lib/perl5/ -Mlocal::lib)" >> ~/.bash_profile`
+    - if BASH: `echo "$(perl -I ~/perl5/lib/perl5/ -Mlocal::lib)" >> ~/.bashrc`
     - if ZSH: `echo "$(perl -I ~/perl5/lib/perl5/ -Mlocal::lib)" >> ~/.zshrc`
  1. install Dist::Zilla with cpanm: `cpanm Dist::Zilla`
  1. clone elastex git repo: `git clone https://github.com/adjust/elastex.git`
