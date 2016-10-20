@@ -12,6 +12,4 @@ From this point, these are the general installation steps:
   - detect your shell with: `echo $SHELL`, then:
     - if BASH: `echo "$(perl -I ~/perl5/lib/perl5/ -Mlocal::lib)" >> ~/.bashrc`
     - if ZSH: `echo "$(perl -I ~/perl5/lib/perl5/ -Mlocal::lib)" >> ~/.zshrc`
- 1. clone elastex git repo: `git clone https://github.com/adjust/elastex.git`
- 1. change into the cloned directory: `cd elastex`
- 1. install elastex and its dependencies: `cpanm .`
+ 1. install elastex and its dependencies: `cpanm https://github.com/adjust/elastex.git`
